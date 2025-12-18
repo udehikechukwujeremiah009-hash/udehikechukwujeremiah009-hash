@@ -29,4 +29,4 @@
 
 ## 🔗 Connect
 - LinkedIn: 
-**udehikechukwujeremiah009-hash/udehikechukwujeremiah009-hash** is a ✨ _special_ ✨ repository because its `README.md` (t
+**udehikechukwujeremiah009-hash/udehikechukwujeremiah009-hash** is a ✨ _special_ ✨ repository because its `README.md`
