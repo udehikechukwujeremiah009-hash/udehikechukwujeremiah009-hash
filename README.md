@@ -1,6 +1,6 @@
-## Hi there 👋
+I'm ## Hi there 👋
 
-<!--## 👋 Hi, I'm Dr. Ikechukwu Udeh
+## 👋 Hi, I'm Dr. Ikechukwu Udeh
 
 👨‍⚕️ Clinician | 🤖 Medical AI Trainee  
 🌍 Interested in applying artificial intelligence to diagnostics, medical imaging, and predictive & preventive healthcare, especially in Africa.
@@ -28,5 +28,5 @@
 ---
 
 ## 🔗 Connect
-- LinkedIn: 
-**udehikechukwujeremiah009-hash/udehikechukwujeremiah009-hash** is a ✨ _special_ ✨ repository because its `README.md`
+- LinkedIn: (add link)
+  https://www.credly.com/badges/c6744298-af58-4146-a1f0-48b279db7c8f
